@@ -9,6 +9,7 @@ For installation please follow the steps for your OS as listed below. Then follo
 - [Optional](Installation#optional)
     - [Yara](Installation#yara)
     - [VirusTotal](Installation#virustotal)
+- [Upgrade](Installation#upgrade)
 
 ## Ubuntu 14.04
 This install has been tested on Ubuntu 14.04 x64 Both server and desktop platforms. The steps should work for later versions but are not tested. 
@@ -99,3 +100,14 @@ Once you have your key create a file named vt_key.py in the VolUtility folder. E
 
     API_KEY = 'yourkeygoeshere'
 
+## Upgrade
+
+### from source
+To upgrade from source simply stop VolUtility cd in the folder and run. 
+
+    git pull
+    
+This will fetch the latest version
+
+### From release
+Download the latest release pacakge and replace your old VolUtility folder with contents from the new one. 
