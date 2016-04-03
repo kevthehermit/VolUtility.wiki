@@ -1,5 +1,15 @@
 For installation please follow the steps for your OS as listed below. Then follow all the optional steps at the end.
 
+**Table of Contents**
+
+- [Ubuntu 14.04](Installation#ubuntu-1404)
+- [SIFT](Installation#sift)
+- [Vagrant](Installation#vagrant)
+- [Docker](Installation#docker)
+- [Optional](Installation#optional)
+    - [Yara](Installation#yara)
+    - [VirusTotal](Installation#virustotal)
+
 ## Ubuntu 14.04
 This install has been tested on Ubuntu 14.04 x64 Both server and desktop platforms. The steps should work for later versions but are not tested. 
 After successfully installing Ubuntu follow these steps to get a functional VolUtility interface.
