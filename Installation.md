@@ -73,6 +73,7 @@ https://yara.readthedocs.org/en/latest/gettingstarted.html#compiling-and-install
 
     $ cd yara-python
     $ sudo python setup.py install
+    $ sudo ldconfig
     
 
 ### VirusTotal
