@@ -25,7 +25,7 @@ Get VolUtility
 
 ******
 ## SIFT
-As of the time of writing there are a couple of different distributions of SIFT V3. Bootstrap which goes on to a base build of Ubuntu 14.04, SIFT V3 distributed with FOR526 which is Ubuntu 12.04 and SIFT V3 from the SANS Website which is xx. This becomes important when selecting which repo to install mongo from so please check your have the correct version. 
+As of the time of writing there are a couple of different distributions of SIFT V3. Bootstrap which goes on to your own build of Ubuntu 14.04, SIFT V3 distributed with FOR526 which is Ubuntu 12.04 and SIFT V3 from the SANS Website which is Ubuntu 14.04. This becomes important when selecting which repo to install mongo from so please check your have the correct version. 
 
     $ sudo apt-get update && sudo apt-get upgrade
     $ sudo pip install pymongo django
