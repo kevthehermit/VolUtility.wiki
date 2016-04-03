@@ -48,6 +48,11 @@ Get VolUtility
 ******
 ## Vagrant
 
+Vagrantfile can be found in the repo - https://github.com/kevthehermit/VolUtility/blob/master/Vagrantfile
+
+Builds a debian/jessie64 OS with all dependancies. 
+Web interface can be found on http://192.168.56.101:8765 after vagrant up
+
 ******
 ##Docker
 
@@ -77,3 +82,10 @@ https://yara.readthedocs.org/en/latest/gettingstarted.html#compiling-and-install
     
 
 ### VirusTotal
+
+To make full use of the virustotal features you need your own API Key. These can be obtained for free from https://virustotal.com
+
+Once you have your key create a file named vt_key.py in the VolUtility folder. Edit the file and add the following line
+
+    API_KEY = 'yourkeygoeshere'
+
