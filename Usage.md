@@ -2,37 +2,9 @@ Basic Configuration and Usage
 
 **Table of Contents**
 
-- [Configuration](Usage#Configuration)
-    - [Plugins](Usage#plugins)
-    - [Profiles](Usage#profiles)
-    - [Yara Rules](Usage#yara-rules)
 - [Sessions](Usage#session)
 
-## Configuration
 
-### Plugins 
-Third party plugins can be included in one of two ways. 
-- Add plugins to the VolUtility/plugins folder
-- From the main page click 'Add Plugins' and enter the full path to the folder containing your plugins.
-
-If you add new plugins after the session has been created you will have to update the available plugins by clicking the refresh button on the Plugin Results ToolBar
-
-  
-### Profiles
-Profiles are required in order for volatility to correctly map memory. By default all windows profiels are included. 
-Profiles for linux and mac are not provided but can be sourced or created.
-- Link to vol profiles
-- Link to create profiles page
-
-Once you have a profile zip package they can be added in a similar manner to plugins. 
-* Copy the zip in to VolUtility/plugins/overlays
-* From the main page click 'Add Plugins' and enter the full path to teh folder containing your profiles. (must be in a subfolder labeled overlays)
-
-### Yara Rules
-Yara rules can be added to the VolUtility/yararules folder.
-If you want your rule to be included in the 'all rules' scan. you will need to add it the index.yar file. 
-
-You will need to refresh the session page in order to see any new rules added. 
 
 ## Sessions
 VolUtiltiy operates on a principal of sessions. Each memory image has its own session that is used to track all the plugin results and associated data. 

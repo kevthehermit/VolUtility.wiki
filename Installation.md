@@ -9,6 +9,10 @@ For installation please follow the steps for your OS as listed below. Then follo
 - [Optional](Installation#optional)
     - [Yara](Installation#yara)
     - [VirusTotal](Installation#virustotal)
+- [Configuration](Usage#Configuration)
+    - [Plugins](Usage#plugins)
+    - [Profiles](Usage#profiles)
+    - [Yara Rules](Usage#yara-rules)
 - [Upgrade](Installation#upgrade)
 
 ## Ubuntu 14.04
@@ -91,14 +95,49 @@ https://yara.readthedocs.org/en/latest/gettingstarted.html#compiling-and-install
     $ sudo python setup.py install
     $ sudo ldconfig
     
-
 ### VirusTotal
 
 To make full use of the virustotal features you need your own API Key. These can be obtained for free from https://virustotal.com
 
-Once you have your key create a file named vt_key.py in the VolUtility folder. Edit the file and add the following line
+You also need to install the python library
 
-    API_KEY = 'yourkeygoeshere'
+    $ sudo pip install virustotal
+
+Enter your key in the config file as described in the following section
+    
+    
+## Configuration
+
+### Config File
+Volutitliy comes with a default config file ```volutility.conf.sample``` If you do not set your own volutility will use the settings in this file. 
+
+To create your own config file copy ```volutility.conf.sample``` to ```volutiltiy.conf``` and populate all the settings. 
+
+
+### Plugins 
+Third party plugins can be included in one of two ways. 
+- Add plugins to the VolUtility/plugins folder
+- From the main page click 'Add Plugins' and enter the full path to the folder containing your plugins.
+
+If you add new plugins after the session has been created you will have to update the available plugins by clicking the refresh button on the Plugin Results ToolBar
+
+  
+### Profiles
+Profiles are required in order for volatility to correctly map memory. By default all windows profiels are included. 
+Profiles for linux and mac are not provided but can be sourced or created.
+- Link to vol profiles
+- Link to create profiles page
+
+Once you have a profile zip package they can be added in a similar manner to plugins. 
+* Copy the zip in to VolUtility/plugins/overlays
+* From the main page click 'Add Plugins' and enter the full path to teh folder containing your profiles. (must be in a subfolder labeled overlays)
+
+### Yara Rules
+Yara rules can be added to the VolUtility/yararules folder.
+If you want your rule to be included in the 'all rules' scan. you will need to add it the index.yar file. 
+
+You will need to refresh the session page in order to see any new rules added. 
+
 
 ## Upgrade
 
@@ -110,4 +149,4 @@ To upgrade from source simply stop VolUtility cd in the folder and run.
 This will fetch the latest version
 
 ### From release
-Download the latest release pacakge and replace your old VolUtility folder with contents from the new one. 
+Download the latest release package and replace your old VolUtility folder with contents from the new one. 
