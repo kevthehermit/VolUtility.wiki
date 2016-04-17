@@ -12,8 +12,8 @@ Basic Configuration and Usage
 
 ### Plugins 
 Third party plugins can be included in one of two ways. 
-1. Add plugins to the VolUtility/plugins folder
-2. From the main page click 'Add Plugins' and enter the full path to the folder containing your plugins.
+1 Add plugins to the VolUtility/plugins folder
+2 From the main page click 'Add Plugins' and enter the full path to the folder containing your plugins.
 
 If you add new plugins after the session has been created you will have to update the available plugins by clicking the refresh button on the Plugin Results ToolBar
 
@@ -25,8 +25,8 @@ Profiles for linux and mac are not provided but can be sourced or created.
 - Link to create profiles page
 
 Once you have a profile zip package they can be added in a similar manner to plugins. 
-1. Copy the zip in to VolUtility/plugins/overlays
-2. From the main page click 'Add Plugins' and enter the full path to teh folder containing your profiles. (must be in a subfolder labeled overlays)
+1 Copy the zip in to VolUtility/plugins/overlays
+2 From the main page click 'Add Plugins' and enter the full path to teh folder containing your profiles. (must be in a subfolder labeled overlays)
 
 ### Yara Rules
 Yara rules can be added to the VolUtility/yararules folder.
