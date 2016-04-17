@@ -25,8 +25,8 @@ Profiles for linux and mac are not provided but can be sourced or created.
 - Link to create profiles page
 
 Once you have a profile zip package they can be added in a similar manner to plugins. 
-1 Copy the zip in to VolUtility/plugins/overlays
-2 From the main page click 'Add Plugins' and enter the full path to teh folder containing your profiles. (must be in a subfolder labeled overlays)
+* Copy the zip in to VolUtility/plugins/overlays
+* From the main page click 'Add Plugins' and enter the full path to teh folder containing your profiles. (must be in a subfolder labeled overlays)
 
 ### Yara Rules
 Yara rules can be added to the VolUtility/yararules folder.
