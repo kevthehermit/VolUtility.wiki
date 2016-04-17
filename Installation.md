@@ -9,10 +9,11 @@ For installation please follow the steps for your OS as listed below. Then follo
 - [Optional](Installation#optional)
     - [Yara](Installation#yara)
     - [VirusTotal](Installation#virustotal)
-- [Configuration](Usage#Configuration)
-    - [Plugins](Usage#plugins)
-    - [Profiles](Usage#profiles)
-    - [Yara Rules](Usage#yara-rules)
+- [Configuration](Installation#Configuration)
+    - [Config File](Installation#config-file)
+    - [Plugins](Installation#plugins)
+    - [Profiles](Installation#profiles)
+    - [Yara Rules](Installation#yara-rules)
 - [Upgrade](Installation#upgrade)
 
 ## Ubuntu 14.04
