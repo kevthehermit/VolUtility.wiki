@@ -12,8 +12,8 @@ Basic Configuration and Usage
 
 ### Plugins 
 Third party plugins can be included in one of two ways. 
-1 Add plugins to the VolUtility/plugins folder
-2 From the main page click 'Add Plugins' and enter the full path to the folder containing your plugins.
+- Add plugins to the VolUtility/plugins folder
+- From the main page click 'Add Plugins' and enter the full path to the folder containing your plugins.
 
 If you add new plugins after the session has been created you will have to update the available plugins by clicking the refresh button on the Plugin Results ToolBar
 
