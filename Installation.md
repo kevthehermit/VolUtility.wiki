@@ -102,7 +102,7 @@ To make full use of the virustotal features you need your own API Key. These can
 
 You also need to install the python library
 
-    $ sudo pip install virustotal
+    $ sudo pip install virustotal-api
 
 Enter your key in the config file as described in the following section
     
