@@ -62,19 +62,6 @@ Get VolUtility
     $ git clone https://github.com/kevthehermit/VolUtility
 
 ******
-## Vagrant
-
-Vagrantfile can be found in the repo - https://github.com/kevthehermit/VolUtility/blob/master/Vagrantfile
-
-Builds a debian/jessie64 OS with all dependancies. 
-Web interface can be found on http://192.168.56.101:8765 after vagrant up
-
-******
-##Docker
-
-Coming Soon 
-
-******
 ## Optional
 
 ### Yara
@@ -105,8 +92,39 @@ You also need to install the python library
     $ sudo pip install virustotal-api
 
 Enter your key in the config file as described in the following section
+
+******
+## Vagrant
+
+Vagrantfile can be found in the repo - https://github.com/kevthehermit/VolUtility/blob/master/Vagrantfile
+
+Builds a debian/jessie64 OS with all dependancies. 
+Web interface can be found on http://192.168.56.101:8765 after vagrant up
+
+******
+##Docker
+
+You can build a docker image yourself from the Dockerfile in extra/docker
+Or you can use the image on the docker hub. This image is automagicaly rebuilt everytime an update is made to the Git Repo. 
+
+To run:
+```sudo docker run -d --name voltest -v /home/localadmin/mem-images:/opt/images -p 8080:8080 kevthehermit/volutility```
+
+This will: 
+- Start the container.
+- Mount ```mem-images``` from your home folder to ```/opt/images``` inside the container (Adjust to match a path to your mem images)
+- Set the web port to HOSTIP:8080
+- Show you the container ID in the console (```sudo docker ps``` will also show container ID's)
+
+Now you can load the interface and use /opt/images/imagename.vmem as the Full Path to memory dump.
+
+Stop the container with ```sudo docker stop containerID```
+Restart the container with ```sudo docker start containerID```
+
+The docker image will persist the mongo database by default. 
+
     
-    
+******  
 ## Configuration
 
 ### Config File
