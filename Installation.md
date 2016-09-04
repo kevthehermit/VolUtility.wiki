@@ -128,7 +128,7 @@ The docker image will persist the mongo database by default.
 ## Configuration
 
 ### Config File
-Volutitliy comes with a default config file ```volutility.conf.sample``` If you do not set your own volutility will use the settings in this file. 
+VolUtiliy comes with a default config file ```volutility.conf.sample``` If you do not set your own volutility will use the settings in this file.
 
 To create your own config file copy ```volutility.conf.sample``` to ```volutiltiy.conf``` and populate all the settings. 
 

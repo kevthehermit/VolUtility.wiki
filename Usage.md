@@ -3,6 +3,7 @@ Basic Configuration and Usage
 **Table of Contents**
 
 - [Sessions](Usage#session)
+- [Sessions](Usage#registry)
 - [Clean DB](Usage#clean-db)
 
 
@@ -25,6 +26,16 @@ Enter the following details.
 Click submit. Once the image is validated the loading screen will close and the page will refresh automatically.
 
 There is no GUI method to modify the Session yet. This can be achieved directly in the DB.
+
+## Registry
+VolUtility includes the Python-Registry Library to provide a native Hive Viewer.
+
+To view Hives follow these steps:
+ - Run the dumpregistry plugin to store all the hive files in the DataBase.
+ - Click the File Details link in the row of the hive you want to view.
+ - Click the Registry button in the new window that opens. This should load the registry viewer.
+ - Click on Nodes to expand them and view any keys.
+ - *Nodes and keys are loaded over ajax so may take a moment for keys to be loaded.*
 
 ## Clean Database
 **Warning**
