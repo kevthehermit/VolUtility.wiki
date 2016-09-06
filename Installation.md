@@ -24,8 +24,27 @@ After successfully installing Ubuntu follow these steps to get a functional VolU
     $ sudo apt-get install python-dev python-pip git 
     $ sudo pip install django distorm3 pymongo pycrypto 
 
-Follow the official steps to install the correct Mongo v3.2 on your system. (Anything 3.0 or higher will work)
-https://docs.mongodb.org/v3.2/tutorial/install-mongodb-on-ubuntu/
+#### Mongo
+
+VolUtility requires a mongo database in order to store analysis results. There are 3 tested configurations
+
+ - Local installation
+ 
+    Follow the official steps to install the correct Mongo v3.2 on your system. (Anything 3.0 or higher will work)
+    https://docs.mongodb.org/v3.2/tutorial/install-mongodb-on-ubuntu/
+ 
+ - Remote Installation
+ 
+    Just point your config file at the IP and port as described in the configuration section.
+ 
+ - Offical Mongo Docker Image
+    
+    Create a container with ```sudo docker run -d -p 27017:27017 --name vol-mongo mongo```
+    Stop a container with ```sudo docker stop 'containerid'```
+    Restart a container with ```sudo docker start containerID``` 
+ 
+
+#### Volatility
 
 We need volatility 2.5 or later.
 
@@ -46,9 +65,27 @@ As of the time of writing there are a couple of different distributions of SIFT 
     $ sudo apt-get update && sudo apt-get upgrade
     $ sudo pip install pymongo django
 
-Follow the official steps to install the correct v3.2 on your system. (Anything 3.0 or higher will work)
-https://docs.mongodb.org/v3.2/tutorial/install-mongodb-on-ubuntu/
+#### Mongo
 
+VolUtility requires a mongo database in order to store analysis results. There are 3 tested configurations
+
+ - Local installation
+ 
+    Follow the official steps to install the correct Mongo v3.2 on your system. (Anything 3.0 or higher will work)
+    https://docs.mongodb.org/v3.2/tutorial/install-mongodb-on-ubuntu/
+ 
+ - Remote Installation
+ 
+    Just point your config file at the IP and port as described in the configuration section.
+ 
+ - Offical Mongo Docker Image
+    
+    Create a container with ```sudo docker run -d -p 27017:27017 --name vol-mongo mongo```
+    Stop a container with ```sudo docker stop 'containerid'```
+    Restart a container with ```sudo docker start containerID``` 
+ 
+
+#### Volatility
 We need volatility 2.5 or later.
 
     $ cd ~/
@@ -130,7 +167,7 @@ The docker image will persist the mongo database by default.
 ### Config File
 VolUtiliy comes with a default config file ```volutility.conf.sample``` If you do not set your own volutility will use the settings in this file.
 
-To create your own config file copy ```volutility.conf.sample``` to ```volutiltiy.conf``` and populate all the settings. 
+To create your own config file copy ```volutility.conf.sample``` to your home drive```~/.volutiltiy.conf``` and populate all the settings using the examples show in the file.
 
 
 ### Plugins 

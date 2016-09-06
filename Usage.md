@@ -3,6 +3,7 @@ Basic Configuration and Usage
 **Table of Contents**
 
 - [Sessions](Usage#session)
+- [Sessions](Usage#context-menu)
 - [Sessions](Usage#registry)
 - [Clean DB](Usage#clean-db)
 
@@ -27,6 +28,14 @@ Click submit. Once the image is validated the loading screen will close and the 
 
 There is no GUI method to modify the Session yet. This can be achieved directly in the DB.
 
+## Context menu.
+The plugin results page when loaded has a right click context menu that can provide advanced options depending on the plugin that is currently displayed:
+ - All - Bookmark / Highlight Row
+ - All - Search Cell Value
+ - pslist - Store Process Memory
+ - filescan - Store File Object
+ - dumpregistry - Navigate Registry Keys
+
 ## Registry
 VolUtility includes the Python-Registry Library to provide a native Hive Viewer.
 
@@ -36,6 +45,33 @@ To view Hives follow these steps:
  - Click the Registry button in the new window that opens. This should load the registry viewer.
  - Click on Nodes to expand them and view any keys.
  - *Nodes and keys are loaded over ajax so may take a moment for keys to be loaded.*
+ 
+ 
+## Command Line
+There are occasions when the WebUI can not achieve the same results as the command line. For these situations the WebUI provides a convenient method to run 
+these commands and to see the output. 
+
+From the Session page Tools Bar select 'Vol Command Line' from the search type then in the search field add your full command line without the vol.py. 
+
+This can include things like | grep > file.txt etc
+
+To simplify matters you can also tell the command line to use the profile and path from the currently loaded session. 
+
+Examples: 
+ - ```%profile% %path% malfind -p 3208 –dump-dir=/tmp/malfind```
+ - ```%profile% %path% pslist | grep explorer.exe > ```
+
+
+
+
+e.g. ```%profile% %path% malfind -p 3208 –dump-dir=/tmp/malfind```
+
+
+**WARNING**
+
+This option can be used to run any command on the host system with the level of access you used to runserver. So avoid any unauthenticated access to the web interface.
+
+
 
 ## Clean Database
 **Warning**
