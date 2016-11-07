@@ -22,7 +22,7 @@ After successfully installing Ubuntu follow these steps to get a functional VolU
 
     $ sudo apt-get update && sudo apt-get upgrade
     $ sudo apt-get install python-dev python-pip git 
-    $ sudo pip install django distorm3 pymongo pycrypto 
+    $ sudo pip install -r requirements.txt
 
 #### Mongo
 

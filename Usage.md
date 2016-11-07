@@ -7,7 +7,6 @@ Basic Configuration and Usage
   - [Community Plugins](Usage#community-plugins)
   - [Profiles](Usage#profiles)
 - [Context Menu](Usage#context-menu)
-- [Registry](Usage#registry)
 - [Command Line](Usage#command-line)
 - [Clean DB](Usage#clean-db)
 
@@ -61,17 +60,6 @@ The plugin results page when loaded has a right click context menu that can prov
  - pslist - Store Process Memory
  - filescan - Store File Object
  - dumpregistry - Navigate Registry Keys
-
-## Registry
-VolUtility includes the Python-Registry Library to provide a native Hive Viewer.
-
-To view Hives follow these steps:
- - Run the dumpregistry plugin to store all the hive files in the DataBase.
- - Click the File Details link in the row of the hive you want to view.
- - Click the Registry button in the new window that opens. This should load the registry viewer.
- - Click on Nodes to expand them and view any keys.
- - *Nodes and keys are loaded over ajax so may take a moment for keys to be loaded.*
-
 
 
 ## Command Line

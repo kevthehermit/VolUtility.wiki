@@ -28,3 +28,16 @@ Welcome to the VolUtility wiki!
 - [Registry](Usage#registry)
 - [Command Line](Usage#command-line)
 - [Clean DB](Usage#clean-db)
+
+[[Extensions]]
+
+- [Extensions](Extensions#extensions)
+- [Post Process](Extensions#post-process)
+  - [IPLookup](Extensions#iplookup)
+- [File Extensions](Extensions#file-extensions)
+  - [Extract Strings](Extensions#extractstrings)
+  - [Hex Viewer](Extensions#hexviewer)
+  - [PST Viewer](Extensions#pstviewer)
+  - [SQLite Viewer](Extensions#sqliteviewer)
+  - [VirusTotal](Extensions#virustotal)
+  - [Yara Scanner](Extensions#yarascanner)
