@@ -59,6 +59,7 @@ Get VolUtility
     
 Install App Specific Requirements
 
+    $ cd VolUtility
     $ sudo pip install -r requirements.txt
 
 ******
