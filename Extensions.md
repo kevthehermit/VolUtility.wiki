@@ -12,6 +12,9 @@ Extension
   - [SQLite Viewer](Extensions#sqliteviewer)
   - [VirusTotal](Extensions#virustotal)
   - [Yara Scanner](Extensions#yarascanner)
+  - [Hive_Viewer](Extensions#hiveviewer)
+  - [Exif_Data](Extensions#exifdata)
+  - [Cuckoo_Sandbox](Extensions#cuckoosandbox)
   
   
 VolUtility comes with an Extensions framework that allow you to add features and functionality to the data that is returned from Volatility plugins. 
@@ -61,6 +64,23 @@ Displays the raw hex of the stored file.
 If you have a stored Outlook PST File then you can parse all the emails and their headers from the PST and view them in the browser. 
 Email Attachments are not yet parsed, You can still download the PST and parse manually. 
 
+In order to use this library you need to have libpff installed. The best way to do this is following the instructions on thir wiki
+https://github.com/libyal/libpff/wiki/Building making sure you enable python.
+
+```
+sudo apt install autoconf automake autopoint libtool pkg-config
+git clone https://github.com/libyal/libpff.git
+cd libpff/
+./synclibs.sh
+./autogen.sh
+./configure --enable-python
+make
+sudo make install
+sudo ldconfig
+
+```
+
+
 To view Hives follow these steps:
  - Run the dumpregistry plugin to store all the hive files in the DataBase.
  - Click the File Details link in the row of the hive you want to view.
@@ -86,3 +106,27 @@ Search VirusTotal for the hash, or alternatively upload the file and then view t
 ###### YaraScanner
 
 Scan stored files against any yara rules you have in the yararules folder. 
+
+###### HiveViewer
+
+Hive Viewer allows you to view registry keys and values in a similar fashion to regedit. Once you have dumped the hives you can navigate them by clicking on nodes and expanding them, if there are any keys present their keys and data values will be presented on the right hand side.
+
+The JavaScript that opens and collapses nodes is still a little buggy I’m working on it. My JavaScript foo is not very strong.
+
+To view Hives follow these steps:
+
+ - Run the dumpregistry plugin to store all the hive files in the DataBase.
+ - Click the File Details link in the row of the hive you want to view.
+ - Click the Registry button in the new window that opens. This should load the registry viewer.
+ - Click on Nodes to expand them and view any keys.
+ - Nodes and keys are loaded over ajax so may take a moment for keys to be loaded.
+ 
+###### ExifData
+ 
+ Parses EXIF metadata from a wide range of file types. Will also display images in the tab.
+ This requires ```sudo apt-get install libimage-exiftool-perl```
+ 
+###### CuckooSandbox
+
+This allows you to submit files to a cuckoo instance. Configured via the volutility.conf file it is disabled by default. 
+In the future I hope to support other sandboxes for now Cuckoo is the only one i have access to.

@@ -2,7 +2,7 @@ For installation please follow the steps for your OS as listed below. Then follo
 
 **Table of Contents**
 
-- [Ubuntu 14.04](Installation#ubuntu-1404)
+- [Ubuntu](Installation#ubuntu)
 - [SIFT](Installation#sift)
 - [Vagrant](Installation#vagrant)
 - [Docker](Installation#docker)
@@ -16,12 +16,12 @@ For installation please follow the steps for your OS as listed below. Then follo
     - [Yara Rules](Installation#yara-rules)
 - [Upgrade](Installation#upgrade)
 
-## Ubuntu 14.04
-This install has been tested on Ubuntu 14.04 x64 Both server and desktop platforms. The steps should work for later versions but are not tested. 
+## Ubuntu
+This install has been tested on Ubuntu 14.04 | 16.04 x64 Both server and desktop platforms. The steps should work for later versions but are not tested. 
 After successfully installing Ubuntu follow these steps to get a functional VolUtility interface.
 
     $ sudo apt-get update && sudo apt-get upgrade
-    $ sudo apt-get install python-dev python-pip git 
+    $ sudo apt-get install python-dev python-pip git libimage-exiftool-perl
 
 #### Mongo
 
