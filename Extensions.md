@@ -80,6 +80,7 @@ sudo ldconfig
 
 ```
 
+Run sudo pip install --upgrade -r requirements.txt from teh VolUtility directory to make sure you have the latest pypff installed
 
 To view Hives follow these steps:
  - Run the dumpregistry plugin to store all the hive files in the DataBase.
