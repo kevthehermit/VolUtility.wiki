@@ -173,6 +173,11 @@ VolUtiliy comes with a default config file ```volutility.conf.sample``` If you d
 
 To create your own config file copy ```volutility.conf.sample``` to your home drive```~/.volutiltiy.conf``` and populate all the settings using the examples show in the file.
 
+If your using the docker image you need to first open a shell in to the container. The following example should help to explain. 
+- ```docker exec -i -t nameofcontainer /bin/bash```
+- ```cp /opt/VolUtility/volutility.conf.sample ~/volutility.conf```
+- ```nano ~/volutility.conf```
+
 
 ### Plugins 
 Third party plugins can be included in one of two ways. 

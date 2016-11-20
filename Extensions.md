@@ -30,6 +30,8 @@ For each row it reads the RemoteIP Column, performs a GeoIP Country lookup and t
 ###### IPLookup
 
 Performs a GeoIP Country lookup for each remote IP. Any RFC IP's will be listed in this same manner. 
+The lookups are performed using GeoLite2 data created by MaxMind, available from
+<a href="http://www.maxmind.com">http://www.maxmind.com</a>.
 
 #### File Extensions.
 These are the more complicated of the two types. 
