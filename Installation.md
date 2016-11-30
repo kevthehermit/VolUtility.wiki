@@ -2,7 +2,7 @@ For installation please follow the steps for your OS as listed below. Then follo
 
 **Table of Contents**
 
-- [Ubuntu 14.04](Installation#ubuntu-1404)
+- [Ubuntu](Installation#ubuntu)
 - [SIFT](Installation#sift)
 - [Vagrant](Installation#vagrant)
 - [Docker](Installation#docker)
@@ -16,13 +16,12 @@ For installation please follow the steps for your OS as listed below. Then follo
     - [Yara Rules](Installation#yara-rules)
 - [Upgrade](Installation#upgrade)
 
-## Ubuntu 14.04
-This install has been tested on Ubuntu 14.04 x64 Both server and desktop platforms. The steps should work for later versions but are not tested. 
+## Ubuntu
+This install has been tested on Ubuntu 14.04 | 16.04 x64 Both server and desktop platforms. The steps should work for later versions but are not tested. 
 After successfully installing Ubuntu follow these steps to get a functional VolUtility interface.
 
     $ sudo apt-get update && sudo apt-get upgrade
-    $ sudo apt-get install python-dev python-pip git 
-    $ sudo pip install -r requirements.txt
+    $ sudo apt-get install python-dev python-pip git libimage-exiftool-perl
 
 #### Mongo
 
@@ -57,6 +56,11 @@ Get VolUtility
 
     $ cd ~/
     $ git clone https://github.com/kevthehermit/VolUtility
+    
+Install App Specific Requirements
+
+    $ cd VolUtility
+    $ sudo pip install -r requirements.txt
 
 ******
 ## SIFT
@@ -169,6 +173,11 @@ Consult the docker guides on how to create persistent data volumes.
 VolUtiliy comes with a default config file ```volutility.conf.sample``` If you do not set your own volutility will use the settings in this file.
 
 To create your own config file copy ```volutility.conf.sample``` to your home drive```~/.volutiltiy.conf``` and populate all the settings using the examples show in the file.
+
+If your using the docker image you need to first open a shell in to the container. The following example should help to explain. 
+- ```docker exec -i -t nameofcontainer /bin/bash```
+- ```cp /opt/VolUtility/volutility.conf.sample ~/volutility.conf```
+- ```nano ~/volutility.conf```
 
 #### Style
 
