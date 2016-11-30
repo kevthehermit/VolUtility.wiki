@@ -158,7 +158,8 @@ Now you can load the interface and use /opt/images/imagename.vmem as the Full Pa
 Stop the container with ```sudo docker stop containerID```
 Restart the container with ```sudo docker start containerID```
 
-The docker image will persist the mongo database by default. 
+The docker image will persist the mongo database inside the container. If you delete the container you will LOOSE the data. 
+Consult the docker guides on how to create persistent data volumes.
 
     
 ******  
@@ -168,6 +169,17 @@ The docker image will persist the mongo database by default.
 VolUtiliy comes with a default config file ```volutility.conf.sample``` If you do not set your own volutility will use the settings in this file.
 
 To create your own config file copy ```volutility.conf.sample``` to your home drive```~/.volutiltiy.conf``` and populate all the settings using the examples show in the file.
+
+#### Style
+
+The default theme is a dark theme with the running cat as a loading image. If you prefer something 'Cleaner' you can change this in the config file. 
+You can use any bootstrap 3 compatible theme - some examples can be found at https://bootswatch.com/
+Slate is the default and SpaceLab is included. 
+
+To add your own copy:
+ - A css file in to web/static/css/
+ - An image or animated gif to use on the loading page in to web/static/img
+ - Update the volutiltiy.conf file to match
 
 
 ### Plugins 
