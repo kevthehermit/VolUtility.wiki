@@ -41,3 +41,7 @@ Welcome to the VolUtility wiki!
   - [SQLite Viewer](Extensions#sqliteviewer)
   - [VirusTotal](Extensions#virustotal)
   - [Yara Scanner](Extensions#yarascanner)
+
+[[Authentication]]
+
+- [Setup](Authentication)
